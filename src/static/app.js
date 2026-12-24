@@ -30,12 +30,14 @@ document.addEventListener("DOMContentLoaded", () => {
         activityCard.appendChild(description);
 
         const schedule = document.createElement("p");
+        schedule.className = "activity-detail";
         const scheduleLabel = document.createElement("strong");
         scheduleLabel.textContent = "Schedule:";
         schedule.append(scheduleLabel, ` ${details.schedule}`);
         activityCard.appendChild(schedule);
 
         const availability = document.createElement("p");
+        availability.className = "activity-detail activity-availability";
         const availabilityLabel = document.createElement("strong");
         availabilityLabel.textContent = "Availability:";
         availability.append(availabilityLabel, ` ${spotsLeft} spots left`);
